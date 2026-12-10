@@ -1,19 +1,20 @@
-# Gold Terminal — скачать последнюю версию (Windows и macOS)
+# Gold Terminal — Download Latest Version (Windows & macOS)
 
-Выберите вашу систему для скачивания актуальной версии **Gold Terminal 3.9.2**:
+Official installers and automatic updates for **Gold Terminal v3.9.2** — an international trading terminal with built-in **English, Deutsch, and Русский** interface.
 
-### 🪟 Windows (Windows 10 / 11, 64-бит)
-- **[Скачать GoldTerminal-3.9.2-Windows.zip](https://github.com/lety4ui/gold-terminal-releases/releases/latest/download/GoldTerminal-3.9.2-Windows.zip)** — архив с установщиком и подробной инструкцией
-- **[Скачать GoldTerminal-Setup-3.9.2.exe](https://github.com/lety4ui/gold-terminal-releases/releases/latest/download/GoldTerminal-Setup-3.9.2.exe)** — установочный файл напрямую (работает с MetaTrader 5 и BingX)
+### 🪟 Windows (Windows 10 / 11, 64-bit)
+- **[Download GoldTerminal-3.9.2-Windows.zip](https://github.com/lety4ui/gold-terminal-releases/releases/latest/download/GoldTerminal-3.9.2-Windows.zip)** — archive with installer & setup guide
+- **[Download GoldTerminal-Setup-3.9.2.exe](https://github.com/lety4ui/gold-terminal-releases/releases/latest/download/GoldTerminal-Setup-3.9.2.exe)** — direct Windows installer (supports MetaTrader 5 & BingX)
 
-### 🍎 macOS (Mac Apple Silicon M1–M4 и Intel)
-- **[Скачать GoldTerminal-3.9.2-macOS.zip](https://github.com/lety4ui/gold-terminal-releases/releases/latest/download/GoldTerminal-3.9.2-macOS.zip)** — распакуйте архив и откройте файл **«Установить Gold Terminal.command»** (работает с живыми котировками и ДЕМО-счётом BingX)
+### 🍎 macOS (Apple Silicon M1–M4 & Intel)
+- **[Download GoldTerminal-3.9.2-macOS.zip](https://github.com/lety4ui/gold-terminal-releases/releases/latest/download/GoldTerminal-3.9.2-macOS.zip)** — unzip and run the included macOS installer script (supports live quotes & DEMO trading via BingX)
 
 ---
 
-### Как начать (7 дней бесплатно)
-1. Установите **Gold Terminal** (права администратора не нужны).
-2. Откройте раздел **«Кабинет»** в терминале и войдите через Telegram-бота **[@goldtermenalbot](https://t.me/goldtermenalbot)**.
-3. Нажмите **«Активировать 7 дней бесплатно»** — тестируйте графики, слои SMC, роботов, стратегии и Советник без риска в учебном режиме ДЕМО.
+### Quick Start (7-Day Free Trial)
+1. Install **Gold Terminal** (no administrator privileges required).
+2. Open **Account (Cabinet)** inside the terminal and sign in via Telegram bot **[@goldtermenalbot](https://t.me/goldtermenalbot)**.
+3. Click **Activate 7 Days Free** — test live charts, SMC layers, robots, strategies, and Trade Advisor risk-free in DEMO mode.
+4. Switch the interface language anytime in the top bar: **English · Deutsch · Русский**.
 
-👉 [Открыть страницу последнего релиза (все файлы и список изменений)](https://github.com/lety4ui/gold-terminal-releases/releases/latest)
+👉 [View Latest Release & Changelog](https://github.com/lety4ui/gold-terminal-releases/releases/latest)
